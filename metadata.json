@@ -1,0 +1,8 @@
+{
+  "name": "Lucid Interior Designs",
+  "description": "Luxury yet approachable modern architectural and interior design studio in Addis Ababa, Ethiopia, founded by Hirut Asrat in 2017.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
